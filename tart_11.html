@@ -21,7 +21,75 @@ img.chapter-image { max-width: 100%; display: block; margin: 1em 0; border-radiu
 <header>
 <h1>Tart Magica</h1>
 </header>
+<style>
+    /* @font-face untuk American Typewriter yang bisa tampil di semua browser */
+    @font-face {
+        font-family: 'American Typewriter';
+        src: url('fonts/american-typewriter.woff2') format('woff2'),
+             url('fonts/american-typewriter.woff') format('woff'),
+             url('fonts/american-typewriter.otf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
 
+    body {
+        font-family: 'American Typewriter', serif;
+        margin: 0;
+        padding: 0;
+        background-color: #fdf6f0;
+        color: #333;
+    }
+
+    header {
+        background-color: #6a4c93;
+        color: white;
+        padding: 1em;
+        text-align: center;
+    }
+
+    main {
+        padding: 2em;
+        max-width: 800px;
+        margin: auto;
+        line-height: 1.8;
+    }
+
+    h2 {
+        color: #6a4c93;
+        margin-top: 0;
+    }
+
+    img.chapter-image {
+        max-width: 100%;
+        display: block;
+        margin: 1em 0;
+        border-radius: 10px;
+    }
+
+    .navigation {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 2em;
+    }
+
+    .navigation button {
+        padding: 0.5em 1.2em;
+        border: none;
+        background-color: #6a4c93;
+        color: white;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    .navigation button:hover {
+        background-color: #532b7d;
+    }
+
+    .disabled {
+        background-color: #aaa;
+        cursor: not-allowed;
+    }
+</style>
 <main id="chapterContent">
 <!-- Chapter akan muncul di sini -->
 </main>
